@@ -56,6 +56,10 @@ Verify after every write:
 dd if=/dev/mmcblk0p1 bs=1 skip=2048 count=16 2>/dev/null | hexdump -v -e '1/1 "%02x"'
 ```
 
+## Trial-then-commit
+
+A trial record is the safe way to arm a newly flashed slot: if it does not boot, the bootloader falls back to the other slot by itself. A healthy install can commit the slot from inside the OS after boot (an init script rewrites the record to `success=1`, `tries=0`), so the slot becomes the default only once it has proven it boots. This is why flashing tools should write a trial record, not a committed one.
+
 ## Safety
 
 - Back up the whole `misc` partition before writing.
