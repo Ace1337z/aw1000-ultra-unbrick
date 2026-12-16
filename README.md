@@ -20,3 +20,8 @@ Recovery outline: force the slot selector to B over USB with MediaTek's Download
 ## Warning
 
 Writing the wrong partition or offset can permanently destroy modem calibration or leave the unit unbootable. Back up `misc` before writing anything, and read the guide fully first.
+
+
+## Website
+
+AW1000 Ultra firmware, compatibility, pricing and recovery notes: [https://aw1000ultra.cv/](https://aw1000ultra.cv/)
